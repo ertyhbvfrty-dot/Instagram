@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Login</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #1B1C1E;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      padding: 0 4%;
+    }
+
+    /* Top Header & Branding */
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 12px;
+      margin-bottom: 30px;
+    }
+
+    .back-button {
+      position: absolute;
+      left: 4%;
+      top: 15px;
+      font-size: 24px;
+      color: #FFFFFF;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .language-selector {
+      color: #9A9DA0;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .instagram-logo {
+      width: 120px;
+      height: 120px;
+      margin: 30px 0;
+    }
+
+    .instagram-logo svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Central Login Form */
+    .login-form {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 12px;
+    }
+
+    .input-field {
+      background-color: #1B1C1E;
+      border: 1px solid #9A9DA0;
+      border-radius: 12px;
+      padding: 16px;
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: normal;
+    }
+
+    .input-field::placeholder {
+      color: #9A9DA0;
+      font-weight: normal;
+    }
+
+    .input-field:focus {
+      outline: none;
+      border-color: #FFFFFF;
+    }
+
+    .login-button {
+      background-color: #0064E0;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 9999px;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .recovery-link {
+      text-align: center;
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 500;
+      margin: 20px 0;
+      text-decoration: none;
+    }
+
+    /* Bottom Footer & System Chrome */
+    .footer {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-bottom: 20px;
+      width: 100%;
+    }
+
+    .create-account-button {
+      background-color: transparent;
+      color: #4493F8;
+      border: 1px solid #0064E0;
+      border-radius: 9999px;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      width: 100%;
+      margin-bottom: 30px;
+      cursor: pointer;
+    }
+
+    .meta-branding {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .meta-icon {
+      width: 24px;
+      height: 24px;
+      margin-right: 8px;
+    }
+
+    .meta-wordmark {
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .gesture-bar {
+      width: 134px;
+      height: 5px;
+      background-color: #9A9DA0;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Header & Branding -->
+  <div class="header">
+    <button class="back-button">&lt;</button>
+    <div class="language-selector">English (US)</div>
+    <div class="instagram-logo">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Instagram">
+        <defs>
+          <linearGradient id="instaGradient" x1="0" y1="100" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffb900"/>
+            <stop offset="35%" stop-color="#ff3040"/>
+            <stop offset="65%" stop-color="#d6249f"/>
+            <stop offset="100%" stop-color="#7a2cff"/>
+          </linearGradient>
+        </defs>
+        <rect x="8" y="8" width="84" height="84" rx="24" fill="none" stroke="url(#instaGradient)" stroke-width="7"/>
+        <circle cx="50" cy="50" r="18" fill="none" stroke="url(#instaGradient)" stroke-width="7"/>
+        <circle cx="74" cy="27" r="5" fill="url(#instaGradient)"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Central Login Form -->
+  <form class="login-form" id="loginForm">
+    <input type="text" class="input-field" name="username" placeholder="Username, email or mobile number" autocomplete="off" required>
+    <input type="password" class="input-field" name="password" placeholder="Password" required>
+    <button type="submit" class="login-button">Log in</button>
+    <a href="#" class="recovery-link">Forgot password?</a>
+  </form>
+
+  <!-- Bottom Footer & System Chrome -->
+  <div class="footer">
+    <button class="create-account-button">Create new account</button>
+    <div class="gesture-bar"></div>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Demo only — no information was sent.');
+    });
+  </script>
+</body>
+</html>
